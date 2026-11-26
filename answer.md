@@ -1,12 +1,12 @@
 # 第3次練習題目-隨堂-QZ3
 >
->學號：1234567 (換成自己的)
+>學號：113111106
 ><br />
->姓名：王小明 (換成自己的)
+>姓名：程章彬
 ><br />
 >作業撰寫時間：180 (mins，包含程式撰寫時間，換成自己的)
 ><br />
->最後撰寫文件日期：2023/09/22 (換成自己的)
+>最後撰寫文件日期：2026/11/27
 >
 
 本份文件包含以下主題：(至少需下面兩項，若是有多者可以自行新增)
@@ -56,5 +56,16 @@ public void mt_getResult(){
 1.
 
 Ans:
+![1](./img/1.png)
+This is codes for healing.
+
+![2](./img/2.png)
+This is code in playercontroller.
+
+![3](./img/3.png)
+This is result for attacked.
+
+![4](./img/4.png)
+This is result for healed.
 
 ## 其他
